@@ -149,7 +149,7 @@ Deployment steps:
 
 After successful deployment, Streamlit generates a public URL for accessing the application.
 
-**Live Demo:** [rl_mazesolver.main.app.py]
+**Live Demo:** [(https://rlmazesolver-tp8mpp2nbsserkpbjkgppt.streamlit.app/)]
 
 ## 🎯 Learning Outcomes
 
